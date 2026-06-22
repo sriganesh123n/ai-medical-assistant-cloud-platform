@@ -1,0 +1,143 @@
+[
+  {
+    "id": "med_1",
+    "name": "Paracetamol (Acetaminophen) 500mg",
+    "category": "Fever & Pain Relief",
+    "description": "Common analgesic and antipyretic medication used to treat fever, headaches, mild body pain, and muscle aches.",
+    "usages": [
+      "Fever reduction",
+      "Headache and migraine relief",
+      "Mild to moderate pain relief",
+      "Toothaches and muscle strains"
+    ],
+    "instructions": "Adults: Take 1-2 tablets every 4-6 hours as needed. Do not exceed 8 tablets (4000mg) in 24 hours. Take after food to prevent mild gastrointestinal upset.",
+    "precautions": [
+      "Do not combine with other paracetamol-containing drugs to avoid liver damage.",
+      "Avoid heavy alcohol use whilst taking Paracetamol.",
+      "Consult a doctor if your fever lasts more than 3 days."
+    ],
+    "sideEffects": [
+      "Nausea (rare)",
+      "Allergic skin reaction (very rare)",
+      "Liver toxicity (only on heavy overdose)"
+    ],
+    "pharmacyLink": "https://www.netmeds.com/catalogsearch/result?q=paracetamol-500mg"
+  },
+  {
+    "id": "med_2",
+    "name": "Amoxicillin 500mg (Antibiotic)",
+    "category": "Infections (Requires Doctor Prescription)",
+    "description": "Broad-spectrum penicillin antibiotic used to treat bacterial infections, including strep throat, sinusitis, ear infections, and urinary tract infections.",
+    "usages": [
+      "Respiratory tract bacterial infections",
+      "Ear, Nose, Throat (ENT) bacterial infections",
+      "Skin and soft tissue bacterial infections",
+      "Urinary tract infections (UTI)"
+    ],
+    "instructions": "Take 1 tablet 2 to 3 times daily as prescribed. It is crucial to complete the entire course of antibiotics, even if symptoms disappear, to prevent the build-up of antibiotic resistance.",
+    "precautions": [
+      "Do not take if you have a known history of penicillin allergy.",
+      "Inform doctor if you have kidney disease or asthma.",
+      "Cannot treat viral infections like the cold or flu."
+    ],
+    "sideEffects": [
+      "Diarrhea or loose stools",
+      "Nausea or stomach upset",
+      "Mild skin rash"
+    ],
+    "pharmacyLink": "https://www.netmeds.com/catalogsearch/result?q=amoxicillin-500mg"
+  },
+  {
+    "id": "med_3",
+    "name": "Cetirizine Hydrochloride 10mg",
+    "category": "Allergies & Cold",
+    "description": "Second-generation antihistamine that reduces natural chemical histamine in the body, helping alleviate allergy symptoms.",
+    "usages": [
+      "Allergic rhinitis (hay fever)",
+      "Watery eyes, runny nose, sneezing",
+      "Skin hives, itching, and rashes"
+    ],
+    "instructions": "Take 1 tablet (10mg) once daily before bedtime. Can be taken with or without food.",
+    "precautions": [
+      "May cause mild drowsiness in some individuals. Avoid driving or operating machinery immediately after initial use.",
+      "Avoid alcohol consumption while taking cetirizine.",
+      "Consult a physician before use if pregnant or nursing."
+    ],
+    "sideEffects": [
+      "Mild drowsiness",
+      "Dry mouth",
+      "Fatigue or headache"
+    ],
+    "pharmacyLink": "https://www.netmeds.com/catalogsearch/result?q=cetirizine-10mg"
+  },
+  {
+    "id": "med_4",
+    "name": "Omerprazole 20mg (Antacid)",
+    "category": "Acidity & GERD",
+    "description": "Proton Pump Inhibitor (PPI) that decreases the amount of acid produced in the stomach, treating acid reflux and heartburn.",
+    "usages": [
+      "Gastroesophageal Reflux Disease (GERD)",
+      "Heartburn and stomach acidity",
+      "Gastric ulcers healing and protection"
+    ],
+    "instructions": "Take 1 capsule daily in the morning, at least 30 minutes before breakfast (on empty stomach) with a glass of water.",
+    "precautions": [
+      "Not meant for immediate heartburn relief.",
+      "Long-term use (over 1 year) should be managed by a doctor.",
+      "Consult if persistent chest pain or unexplained weight loss occurs."
+    ],
+    "sideEffects": [
+      "Headache",
+      "Stomach pain or gas",
+      "Mild diarrhea or constipation"
+    ],
+    "pharmacyLink": "https://www.netmeds.com/catalogsearch/result?q=omeprazole-20mg"
+  },
+  {
+    "id": "med_5",
+    "name": "Ibuprofen 400mg",
+    "category": "Anti-inflammatory & Pain",
+    "description": "Nonsteroidal anti-inflammatory drug (NSAID) that reduces hormones producing inflammation and pain in the body.",
+    "usages": [
+      "Joint pains (arthritis)",
+      "Toothaches, dental pain",
+      "Menstrual cramp relief",
+      "Sports injury pain & swelling"
+    ],
+    "instructions": "Take 1 tablet every 6 hours as needed with a glass of water or milk. Always take with food to protect stomach lining.",
+    "precautions": [
+      "Avoid if you have active stomach ulcers, kidney, or heart conditions.",
+      "Do not combine with other NSAIDs (such as Aspirin or Naproxen).",
+      "Limit consecutive usage to 10 days unless directed by a doctor."
+    ],
+    "sideEffects": [
+      "Indigestion or heartburn",
+      "Dizziness or buzzing in ears",
+      "Stomach irritation"
+    ],
+    "pharmacyLink": "https://www.netmeds.com/catalogsearch/result?q=ibuprofen-400mg"
+  },
+  {
+    "id": "med_6",
+    "name": "Atorvastatin 10mg",
+    "category": "Cholesterol & General Health (Prescription Only)",
+    "description": "Statin medication used to lower blood cholesterol and triglycerides, reducing risks of stroke and heart attack.",
+    "usages": [
+      "High cholesterol management",
+      "Cardiovascular disease prevention",
+      "Atherosclerosis plaque stabilization"
+    ],
+    "instructions": "Take 1 tablet once daily, preferably at night, with or without food, as directed by your physician.",
+    "precautions": [
+      "Avoid eating large quantities of grapefruit or drinking grapefruit juice.",
+      "Contraindicated in active liver disease or pregnancy.",
+      "Report unexplained muscle pain or weakness immediately to your doctor."
+    ],
+    "sideEffects": [
+      "Joint pain",
+      "Mild headache",
+      "Digestive changes or muscle aches"
+    ],
+    "pharmacyLink": "https://www.netmeds.com/catalogsearch/result?q=atorvastatin-10mg"
+  }
+]

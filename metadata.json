@@ -1,0 +1,6 @@
+{
+  "name": "AI Medical Assistant Cloud Platform",
+  "description": "Interactive platform for AI-powered symptom analysis, multi-lingual voice assistant, medical report storage, doctor consultations, and an admin dashboard.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

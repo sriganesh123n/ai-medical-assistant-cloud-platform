@@ -1,0 +1,31 @@
+[
+  {
+    "id": "admin_user",
+    "name": "MedCloud Admin",
+    "email": "admin@medcloud.com",
+    "passwordHash": "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9",
+    "role": "admin",
+    "createdAt": "2026-06-20T13:55:16.658Z",
+    "profile": {
+      "phone": "+91 99999 99999",
+      "address": "MedCloud HQ Command Suite"
+    }
+  },
+  {
+    "id": "pat_demo",
+    "name": "Sriganesh Harish",
+    "email": "sriganeshharishk@gmail.com",
+    "passwordHash": "ef92b778bafe771e89245b89ecbc08a44a4e166c06659911881f383d4473e94f",
+    "role": "patient",
+    "createdAt": "2026-06-20T13:55:16.659Z",
+    "profile": {
+      "phone": "+91 98765 43210",
+      "dob": "1998-05-12",
+      "gender": "Male",
+      "bloodGroup": "O+",
+      "address": "12, College Road, Nungambakkam, Chennai, TN, India",
+      "allergies": "Penicillin, Pollen",
+      "medicalHistory": "Childhood asthma, Mild dust allergy"
+    }
+  }
+]

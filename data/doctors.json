@@ -1,0 +1,182 @@
+[
+  {
+    "id": "doc_1",
+    "name": "Dr. Anand Ramakrishnan",
+    "specialization": "Cardiology",
+    "experience": 15,
+    "rating": 4.9,
+    "availableDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri"
+    ],
+    "availableSlots": [
+      "09:00 AM",
+      "10:30 AM",
+      "11:30 AM",
+      "03:00 PM",
+      "04:30 PM"
+    ],
+    "consultationFee": "₹2,000 ($25)",
+    "email": "anand.r@medcloud.com",
+    "phone": "+91 94440 12345"
+  },
+  {
+    "id": "doc_2",
+    "name": "Dr. Meera Krishnan",
+    "specialization": "Pediatrics",
+    "experience": 10,
+    "rating": 4.8,
+    "availableDays": [
+      "Mon",
+      "Wed",
+      "Fri"
+    ],
+    "availableSlots": [
+      "10:00 AM",
+      "11:00 AM",
+      "12:00 PM",
+      "02:00 PM",
+      "04:00 PM"
+    ],
+    "consultationFee": "₹1,200 ($15)",
+    "email": "meera.k@medcloud.com",
+    "phone": "+91 98401 56789"
+  },
+  {
+    "id": "doc_3",
+    "name": "Dr. Rajesh Kumar",
+    "specialization": "General Medicine",
+    "experience": 12,
+    "rating": 4.7,
+    "availableDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "availableSlots": [
+      "08:30 AM",
+      "09:30 AM",
+      "10:30 AM",
+      "02:30 PM",
+      "03:30 PM",
+      "05:00 PM"
+    ],
+    "consultationFee": "₹1,000 ($12)",
+    "email": "rajesh.md@medcloud.com",
+    "phone": "+91 94220 98765"
+  },
+  {
+    "id": "doc_4",
+    "name": "Dr. Shalini Shanmugam",
+    "specialization": "Dermatology",
+    "experience": 8,
+    "rating": 4.8,
+    "availableDays": [
+      "Tue",
+      "Thu",
+      "Sat"
+    ],
+    "availableSlots": [
+      "11:00 AM",
+      "12:30 PM",
+      "03:30 PM",
+      "05:00 PM"
+    ],
+    "consultationFee": "₹1,500 ($18)",
+    "email": "shalini.s@medcloud.com",
+    "phone": "+91 98305 43210"
+  },
+  {
+    "id": "doc_5",
+    "name": "Dr. Vigneshwaran Sundaram",
+    "specialization": "Neurology",
+    "experience": 18,
+    "rating": 4.9,
+    "availableDays": [
+      "Mon",
+      "Wed",
+      "Fri"
+    ],
+    "availableSlots": [
+      "09:00 AM",
+      "10:30 AM",
+      "02:00 PM",
+      "04:00 PM"
+    ],
+    "consultationFee": "₹2,500 ($30)",
+    "email": "vignesh.neuro@medcloud.com",
+    "phone": "+91 99401 11223"
+  },
+  {
+    "id": "doc_6",
+    "name": "Dr. Priya Balasubramanian",
+    "specialization": "Gynecology",
+    "experience": 11,
+    "rating": 4.8,
+    "availableDays": [
+      "Mon",
+      "Tue",
+      "Thu",
+      "Fri"
+    ],
+    "availableSlots": [
+      "10:30 AM",
+      "11:30 AM",
+      "03:00 PM",
+      "04:00 PM",
+      "06:00 PM"
+    ],
+    "consultationFee": "₹1,500 ($18)",
+    "email": "priya.b@medcloud.com",
+    "phone": "+91 97902 44556"
+  },
+  {
+    "id": "doc_7",
+    "name": "Dr. Manoj Abraham",
+    "specialization": "Orthopedics",
+    "experience": 14,
+    "rating": 4.7,
+    "availableDays": [
+      "Mon",
+      "Wed",
+      "Thu"
+    ],
+    "availableSlots": [
+      "09:15 AM",
+      "11:15 AM",
+      "02:15 PM",
+      "04:15 PM"
+    ],
+    "consultationFee": "₹1,800 ($22)",
+    "email": "manoj.ortho@medcloud.com",
+    "phone": "+91 90031 99887"
+  },
+  {
+    "id": "doc_8",
+    "name": "Dr. Ramya Sivasankar",
+    "specialization": "Psychiatry",
+    "experience": 13,
+    "rating": 4.9,
+    "availableDays": [
+      "Tue",
+      "Wed",
+      "Fri"
+    ],
+    "availableSlots": [
+      "10:00 AM",
+      "11:30 AM",
+      "02:00 PM",
+      "03:30 PM",
+      "05:00 PM"
+    ],
+    "consultationFee": "₹2,000 ($25)",
+    "email": "ramya.psych@medcloud.com",
+    "phone": "+91 91234 56780"
+  }
+]
